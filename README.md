@@ -21,7 +21,7 @@ Despite a rapidly growing Indian logistics market, the company struggled to scal
 
 The enterprise manages two primary logistics revenue streams: **Nominated Shipments** and **Direct Shipments**.
 
-* **Nominated Shipments** are routed through the global corporate network and depend heavily on the company's international reputation and existing overseas contracts rather than local sales efforts[cite: 4].
+* **Nominated Shipments** are routed through the global corporate network and depend heavily on the company's international reputation and existing overseas contracts rather than local sales efforts.
 * **Direct Shipments** are secured locally via regional sales pitches, active client relationships, and marketing pipelines.
 
 Initial analysis revealed that the overall corporate revenue stagnation was heavily influenced by the Nominated Shipments stream. Because Nominated Shipments are largely outside the direct operational control of the Indian subsidiary, the only viable strategic path to break the stagnation was to drastically optimize and scale the **Direct Shipments** stream.
